@@ -3,16 +3,16 @@
   "latitud": -24.79,
   "longitud": -65.41,
   "zona_horaria": "America/Argentina/Salta",
-  "actualizado": "2026-12-17T17:45",
+  "actualizado": "2026-12-17T21:15",
   "actual": {
-    "temperatura_c": 27.4,
-    "sensacion_termica_c": 28.3,
-    "humedad_pct": 55,
+    "temperatura_c": 22.4,
+    "sensacion_termica_c": 24.7,
+    "humedad_pct": 81,
     "precipitacion_mm": 0.0,
-    "viento_kmh": 12.9,
-    "viento_direccion_grados": 27,
-    "codigo_clima": 2,
-    "es_de_dia": true
+    "viento_kmh": 7.1,
+    "viento_direccion_grados": 354,
+    "codigo_clima": 1,
+    "es_de_dia": false
   },
   "pronostico": [
     {
@@ -32,7 +32,7 @@
       "max_c": 32.2,
       "min_c": 18.9,
       "lluvia_mm": 0.4,
-      "prob_lluvia_pct": 78,
+      "prob_lluvia_pct": 75,
       "uv_max": 10.3,
       "amanecer": "2026-12-18T06:27",
       "atardecer": "2026-12-18T20:08"
@@ -43,8 +43,8 @@
       "max_c": 28.3,
       "min_c": 20.1,
       "lluvia_mm": 15.4,
-      "prob_lluvia_pct": 83,
-      "uv_max": 2.2,
+      "prob_lluvia_pct": 71,
+      "uv_max": 4.8,
       "amanecer": "2026-12-19T06:28",
       "atardecer": "2026-12-19T20:09"
     },
@@ -54,8 +54,8 @@
       "max_c": 28.5,
       "min_c": 20.1,
       "lluvia_mm": 3.2,
-      "prob_lluvia_pct": 57,
-      "uv_max": 8.75,
+      "prob_lluvia_pct": 51,
+      "uv_max": 7.35,
       "amanecer": "2026-12-20T06:28",
       "atardecer": "2026-12-20T20:09"
     },
@@ -65,8 +65,8 @@
       "max_c": 30.4,
       "min_c": 21.6,
       "lluvia_mm": 3.9,
-      "prob_lluvia_pct": 18,
-      "uv_max": 10.35,
+      "prob_lluvia_pct": 31,
+      "uv_max": 9.85,
       "amanecer": "2026-12-21T06:29",
       "atardecer": "2026-12-21T20:10"
     },
@@ -77,7 +77,7 @@
       "min_c": 22.1,
       "lluvia_mm": 0.0,
       "prob_lluvia_pct": 42,
-      "uv_max": 10.35,
+      "uv_max": 10.4,
       "amanecer": "2026-12-22T06:29",
       "atardecer": "2026-12-22T20:10"
     },
@@ -88,7 +88,7 @@
       "min_c": 21.0,
       "lluvia_mm": 0.0,
       "prob_lluvia_pct": 45,
-      "uv_max": 10.1,
+      "uv_max": 9.6,
       "amanecer": "2026-12-23T06:30",
       "atardecer": "2026-12-23T20:11"
     }
