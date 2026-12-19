@@ -3,16 +3,16 @@
   "latitud": -38.0,
   "longitud": -57.56,
   "zona_horaria": "America/Argentina/Buenos_Aires",
-  "actualizado": "2026-12-18T19:30",
+  "actualizado": "2026-12-18T22:45",
   "actual": {
-    "temperatura_c": 16.0,
-    "sensacion_termica_c": 14.7,
-    "humedad_pct": 84,
+    "temperatura_c": 15.3,
+    "sensacion_termica_c": 14.1,
+    "humedad_pct": 85,
     "precipitacion_mm": 0.0,
-    "viento_kmh": 16.4,
-    "viento_direccion_grados": 113,
+    "viento_kmh": 14.3,
+    "viento_direccion_grados": 100,
     "codigo_clima": 0,
-    "es_de_dia": true
+    "es_de_dia": false
   },
   "pronostico": [
     {
@@ -21,7 +21,7 @@
       "max_c": 22.3,
       "min_c": 15.1,
       "lluvia_mm": 0.8,
-      "prob_lluvia_pct": 47,
+      "prob_lluvia_pct": 73,
       "uv_max": 8.5,
       "amanecer": "2026-12-18T05:22",
       "atardecer": "2026-12-18T20:11"
@@ -32,8 +32,8 @@
       "max_c": 21.1,
       "min_c": 14.9,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 35,
-      "uv_max": 8.85,
+      "prob_lluvia_pct": 37,
+      "uv_max": 9.05,
       "amanecer": "2026-12-19T05:23",
       "atardecer": "2026-12-19T20:11"
     },
@@ -43,8 +43,8 @@
       "max_c": 24.8,
       "min_c": 18.0,
       "lluvia_mm": 5.5,
-      "prob_lluvia_pct": 79,
-      "uv_max": 6.5,
+      "prob_lluvia_pct": 76,
+      "uv_max": 5.9,
       "amanecer": "2026-12-20T05:23",
       "atardecer": "2026-12-20T20:12"
     },
@@ -54,8 +54,8 @@
       "max_c": 25.6,
       "min_c": 19.1,
       "lluvia_mm": 4.4,
-      "prob_lluvia_pct": 55,
-      "uv_max": 7.45,
+      "prob_lluvia_pct": 65,
+      "uv_max": 8.6,
       "amanecer": "2026-12-21T05:24",
       "atardecer": "2026-12-21T20:12"
     },
@@ -65,7 +65,7 @@
       "max_c": 27.8,
       "min_c": 17.6,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 45,
+      "prob_lluvia_pct": 47,
       "uv_max": 9.15,
       "amanecer": "2026-12-22T05:24",
       "atardecer": "2026-12-22T20:13"
@@ -76,8 +76,8 @@
       "max_c": 25.7,
       "min_c": 16.7,
       "lluvia_mm": 0.9,
-      "prob_lluvia_pct": 40,
-      "uv_max": 6.55,
+      "prob_lluvia_pct": 43,
+      "uv_max": 7.1,
       "amanecer": "2026-12-23T05:25",
       "atardecer": "2026-12-23T20:13"
     },
@@ -87,8 +87,8 @@
       "max_c": 26.6,
       "min_c": 14.6,
       "lluvia_mm": 10.5,
-      "prob_lluvia_pct": 28,
-      "uv_max": 7.25,
+      "prob_lluvia_pct": 26,
+      "uv_max": 8.45,
       "amanecer": "2026-12-24T05:25",
       "atardecer": "2026-12-24T20:14"
     }
