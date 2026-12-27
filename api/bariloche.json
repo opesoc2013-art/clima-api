@@ -3,29 +3,18 @@
   "latitud": -41.13,
   "longitud": -71.31,
   "zona_horaria": "America/Argentina/Salta",
-  "actualizado": "2026-12-26T21:15",
+  "actualizado": "2026-12-27T03:45",
   "actual": {
-    "temperatura_c": 14.8,
-    "sensacion_termica_c": 12.9,
-    "humedad_pct": 65,
+    "temperatura_c": 9.1,
+    "sensacion_termica_c": 7.9,
+    "humedad_pct": 89,
     "precipitacion_mm": 0.0,
-    "viento_kmh": 10.3,
-    "viento_direccion_grados": 281,
+    "viento_kmh": 3.9,
+    "viento_direccion_grados": 202,
     "codigo_clima": 0,
-    "es_de_dia": true
+    "es_de_dia": false
   },
   "pronostico": [
-    {
-      "fecha": "2026-12-26",
-      "codigo_clima": 51,
-      "max_c": 19.2,
-      "min_c": 9.7,
-      "lluvia_mm": 0.2,
-      "prob_lluvia_pct": 55,
-      "uv_max": 9.3,
-      "amanecer": "2026-12-26T06:11",
-      "atardecer": "2026-12-26T21:19"
-    },
     {
       "fecha": "2026-12-27",
       "codigo_clima": 45,
@@ -44,7 +33,7 @@
       "min_c": 11.6,
       "lluvia_mm": 0.0,
       "prob_lluvia_pct": 0,
-      "uv_max": 8.8,
+      "uv_max": 9.25,
       "amanecer": "2026-12-28T06:13",
       "atardecer": "2026-12-28T21:20"
     },
@@ -54,7 +43,7 @@
       "max_c": 14.1,
       "min_c": 7.7,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 19,
+      "prob_lluvia_pct": 15,
       "uv_max": 9.35,
       "amanecer": "2026-12-29T06:13",
       "atardecer": "2026-12-29T21:20"
@@ -65,7 +54,7 @@
       "max_c": 20.2,
       "min_c": 5.2,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 2,
+      "prob_lluvia_pct": 0,
       "uv_max": 9.3,
       "amanecer": "2026-12-30T06:14",
       "atardecer": "2026-12-30T21:20"
@@ -91,6 +80,17 @@
       "uv_max": 9.25,
       "amanecer": "2027-01-01T06:16",
       "atardecer": "2027-01-01T21:21"
+    },
+    {
+      "fecha": "2027-01-02",
+      "codigo_clima": 2,
+      "max_c": 28.5,
+      "min_c": 15.8,
+      "lluvia_mm": 0.0,
+      "prob_lluvia_pct": 31,
+      "uv_max": 9.15,
+      "amanecer": "2027-01-02T06:17",
+      "atardecer": "2027-01-02T21:21"
     }
   ],
   "fuente": "Open-Meteo.com"

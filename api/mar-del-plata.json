@@ -3,29 +3,18 @@
   "latitud": -38.0,
   "longitud": -57.56,
   "zona_horaria": "America/Argentina/Buenos_Aires",
-  "actualizado": "2026-12-26T21:15",
+  "actualizado": "2026-12-27T03:45",
   "actual": {
-    "temperatura_c": 17.8,
-    "sensacion_termica_c": 14.9,
-    "humedad_pct": 64,
+    "temperatura_c": 14.4,
+    "sensacion_termica_c": 12.9,
+    "humedad_pct": 78,
     "precipitacion_mm": 0.0,
-    "viento_kmh": 21.5,
-    "viento_direccion_grados": 219,
+    "viento_kmh": 11.6,
+    "viento_direccion_grados": 233,
     "codigo_clima": 0,
     "es_de_dia": false
   },
   "pronostico": [
-    {
-      "fecha": "2026-12-26",
-      "codigo_clima": 51,
-      "max_c": 24.5,
-      "min_c": 16.8,
-      "lluvia_mm": 0.2,
-      "prob_lluvia_pct": 98,
-      "uv_max": 9.1,
-      "amanecer": "2026-12-26T05:27",
-      "atardecer": "2026-12-26T20:14"
-    },
     {
       "fecha": "2026-12-27",
       "codigo_clima": 1,
@@ -53,9 +42,9 @@
       "codigo_clima": 51,
       "max_c": 32.6,
       "min_c": 17.1,
-      "lluvia_mm": 0.1,
-      "prob_lluvia_pct": 20,
-      "uv_max": 9.1,
+      "lluvia_mm": 0.3,
+      "prob_lluvia_pct": 29,
+      "uv_max": 9.0,
       "amanecer": "2026-12-29T05:28",
       "atardecer": "2026-12-29T20:15"
     },
@@ -64,9 +53,9 @@
       "codigo_clima": 80,
       "max_c": 17.2,
       "min_c": 13.0,
-      "lluvia_mm": 6.0,
-      "prob_lluvia_pct": 57,
-      "uv_max": 7.75,
+      "lluvia_mm": 6.9,
+      "prob_lluvia_pct": 65,
+      "uv_max": 6.0,
       "amanecer": "2026-12-30T05:29",
       "atardecer": "2026-12-30T20:15"
     },
@@ -76,8 +65,8 @@
       "max_c": 24.6,
       "min_c": 11.6,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 16,
-      "uv_max": 6.5,
+      "prob_lluvia_pct": 14,
+      "uv_max": 9.05,
       "amanecer": "2026-12-31T05:30",
       "atardecer": "2026-12-31T20:15"
     },
@@ -87,10 +76,21 @@
       "max_c": 24.3,
       "min_c": 14.5,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 0,
+      "prob_lluvia_pct": 2,
       "uv_max": 9.1,
       "amanecer": "2027-01-01T05:31",
       "atardecer": "2027-01-01T20:16"
+    },
+    {
+      "fecha": "2027-01-02",
+      "codigo_clima": 0,
+      "max_c": 22.3,
+      "min_c": 16.3,
+      "lluvia_mm": 0.0,
+      "prob_lluvia_pct": 2,
+      "uv_max": 8.6,
+      "amanecer": "2027-01-02T05:32",
+      "atardecer": "2027-01-02T20:16"
     }
   ],
   "fuente": "Open-Meteo.com"
