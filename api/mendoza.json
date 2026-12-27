@@ -3,16 +3,16 @@
   "latitud": -32.89,
   "longitud": -68.83,
   "zona_horaria": "America/Argentina/Mendoza",
-  "actualizado": "2026-12-26T17:30",
+  "actualizado": "2026-12-26T21:15",
   "actual": {
-    "temperatura_c": 28.6,
-    "sensacion_termica_c": 24.9,
-    "humedad_pct": 15,
+    "temperatura_c": 25.5,
+    "sensacion_termica_c": 22.4,
+    "humedad_pct": 17,
     "precipitacion_mm": 0.0,
-    "viento_kmh": 14.6,
-    "viento_direccion_grados": 10,
+    "viento_kmh": 5.6,
+    "viento_direccion_grados": 338,
     "codigo_clima": 0,
-    "es_de_dia": true
+    "es_de_dia": false
   },
   "pronostico": [
     {
@@ -29,8 +29,8 @@
     {
       "fecha": "2026-12-27",
       "codigo_clima": 1,
-      "max_c": 32.5,
-      "min_c": 18.2,
+      "max_c": 32.8,
+      "min_c": 18.0,
       "lluvia_mm": 0.0,
       "prob_lluvia_pct": 0,
       "uv_max": 9.8,
@@ -41,7 +41,7 @@
       "fecha": "2026-12-28",
       "codigo_clima": 0,
       "max_c": 35.4,
-      "min_c": 20.1,
+      "min_c": 20.0,
       "lluvia_mm": 0.0,
       "prob_lluvia_pct": 0,
       "uv_max": 9.8,
@@ -51,10 +51,10 @@
     {
       "fecha": "2026-12-29",
       "codigo_clima": 0,
-      "max_c": 35.8,
-      "min_c": 24.3,
+      "max_c": 36.3,
+      "min_c": 24.1,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 1,
+      "prob_lluvia_pct": 3,
       "uv_max": 9.75,
       "amanecer": "2026-12-29T06:28",
       "atardecer": "2026-12-29T20:46"
@@ -62,22 +62,22 @@
     {
       "fecha": "2026-12-30",
       "codigo_clima": 1,
-      "max_c": 27.6,
+      "max_c": 27.8,
       "min_c": 21.2,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 24,
-      "uv_max": 9.45,
+      "prob_lluvia_pct": 37,
+      "uv_max": 9.65,
       "amanecer": "2026-12-30T06:29",
       "atardecer": "2026-12-30T20:46"
     },
     {
       "fecha": "2026-12-31",
-      "codigo_clima": 1,
-      "max_c": 30.5,
-      "min_c": 16.1,
+      "codigo_clima": 0,
+      "max_c": 31.1,
+      "min_c": 16.9,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 4,
-      "uv_max": 9.65,
+      "prob_lluvia_pct": 2,
+      "uv_max": 9.7,
       "amanecer": "2026-12-31T06:29",
       "atardecer": "2026-12-31T20:46"
     },
@@ -85,10 +85,10 @@
       "fecha": "2027-01-01",
       "codigo_clima": 1,
       "max_c": 34.5,
-      "min_c": 20.0,
+      "min_c": 20.4,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 41,
-      "uv_max": 9.7,
+      "prob_lluvia_pct": 27,
+      "uv_max": 8.9,
       "amanecer": "2027-01-01T06:30",
       "atardecer": "2027-01-01T20:46"
     }
