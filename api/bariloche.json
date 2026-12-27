@@ -3,14 +3,14 @@
   "latitud": -41.13,
   "longitud": -71.31,
   "zona_horaria": "America/Argentina/Salta",
-  "actualizado": "2026-12-27T16:15",
+  "actualizado": "2026-12-27T20:15",
   "actual": {
-    "temperatura_c": 25.1,
-    "sensacion_termica_c": 24.6,
-    "humedad_pct": 30,
+    "temperatura_c": 21.4,
+    "sensacion_termica_c": 19.5,
+    "humedad_pct": 43,
     "precipitacion_mm": 0.0,
-    "viento_kmh": 11.8,
-    "viento_direccion_grados": 333,
+    "viento_kmh": 9.7,
+    "viento_direccion_grados": 258,
     "codigo_clima": 0,
     "es_de_dia": true
   },
@@ -33,7 +33,7 @@
       "min_c": 10.8,
       "lluvia_mm": 0.0,
       "prob_lluvia_pct": 0,
-      "uv_max": 8.8,
+      "uv_max": 8.95,
       "amanecer": "2026-12-28T06:13",
       "atardecer": "2026-12-28T21:20"
     },
@@ -43,8 +43,8 @@
       "max_c": 13.7,
       "min_c": 8.1,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 6,
-      "uv_max": 9.35,
+      "prob_lluvia_pct": 4,
+      "uv_max": 9.3,
       "amanecer": "2026-12-29T06:13",
       "atardecer": "2026-12-29T21:20"
     },
@@ -66,7 +66,7 @@
       "min_c": 11.0,
       "lluvia_mm": 0.0,
       "prob_lluvia_pct": 0,
-      "uv_max": 9.3,
+      "uv_max": 9.25,
       "amanecer": "2026-12-31T06:15",
       "atardecer": "2026-12-31T21:20"
     },
@@ -76,8 +76,8 @@
       "max_c": 28.6,
       "min_c": 16.0,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 6,
-      "uv_max": 9.35,
+      "prob_lluvia_pct": 0,
+      "uv_max": 9.3,
       "amanecer": "2027-01-01T06:16",
       "atardecer": "2027-01-01T21:21"
     },
@@ -88,7 +88,7 @@
       "min_c": 17.2,
       "lluvia_mm": 0.0,
       "prob_lluvia_pct": 35,
-      "uv_max": 8.6,
+      "uv_max": 8.4,
       "amanecer": "2027-01-02T06:17",
       "atardecer": "2027-01-02T21:21"
     }

@@ -3,16 +3,16 @@
   "latitud": -34.92,
   "longitud": -57.95,
   "zona_horaria": "America/Argentina/Buenos_Aires",
-  "actualizado": "2026-12-27T16:15",
+  "actualizado": "2026-12-27T20:15",
   "actual": {
-    "temperatura_c": 26.0,
-    "sensacion_termica_c": 25.9,
-    "humedad_pct": 35,
+    "temperatura_c": 20.6,
+    "sensacion_termica_c": 19.7,
+    "humedad_pct": 61,
     "precipitacion_mm": 0.0,
-    "viento_kmh": 8.9,
-    "viento_direccion_grados": 97,
+    "viento_kmh": 12.5,
+    "viento_direccion_grados": 95,
     "codigo_clima": 0,
-    "es_de_dia": true
+    "es_de_dia": false
   },
   "pronostico": [
     {
@@ -43,7 +43,7 @@
       "max_c": 31.5,
       "min_c": 21.7,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 5,
+      "prob_lluvia_pct": 12,
       "uv_max": 9.25,
       "amanecer": "2026-12-29T05:39",
       "atardecer": "2026-12-29T20:07"
@@ -54,8 +54,8 @@
       "max_c": 25.1,
       "min_c": 15.3,
       "lluvia_mm": 5.1,
-      "prob_lluvia_pct": 36,
-      "uv_max": 6.5,
+      "prob_lluvia_pct": 43,
+      "uv_max": 4.95,
       "amanecer": "2026-12-30T05:39",
       "atardecer": "2026-12-30T20:08"
     },
@@ -65,7 +65,7 @@
       "max_c": 24.7,
       "min_c": 12.0,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 2,
+      "prob_lluvia_pct": 0,
       "uv_max": 9.15,
       "amanecer": "2026-12-31T05:40",
       "atardecer": "2026-12-31T20:08"
@@ -77,7 +77,7 @@
       "min_c": 18.1,
       "lluvia_mm": 0.0,
       "prob_lluvia_pct": 2,
-      "uv_max": 8.85,
+      "uv_max": 8.65,
       "amanecer": "2027-01-01T05:41",
       "atardecer": "2027-01-01T20:08"
     },
@@ -87,8 +87,8 @@
       "max_c": 30.0,
       "min_c": 21.0,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 6,
-      "uv_max": 9.3,
+      "prob_lluvia_pct": 0,
+      "uv_max": 8.8,
       "amanecer": "2027-01-02T05:42",
       "atardecer": "2027-01-02T20:08"
     }

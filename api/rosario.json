@@ -3,16 +3,16 @@
   "latitud": -32.95,
   "longitud": -60.65,
   "zona_horaria": "America/Argentina/Cordoba",
-  "actualizado": "2026-12-27T16:15",
+  "actualizado": "2026-12-27T20:15",
   "actual": {
-    "temperatura_c": 27.6,
-    "sensacion_termica_c": 29.3,
-    "humedad_pct": 46,
+    "temperatura_c": 23.6,
+    "sensacion_termica_c": 24.3,
+    "humedad_pct": 63,
     "precipitacion_mm": 0.0,
-    "viento_kmh": 8.3,
-    "viento_direccion_grados": 120,
-    "codigo_clima": 1,
-    "es_de_dia": true
+    "viento_kmh": 9.9,
+    "viento_direccion_grados": 125,
+    "codigo_clima": 0,
+    "es_de_dia": false
   },
   "pronostico": [
     {
@@ -32,8 +32,8 @@
       "max_c": 28.6,
       "min_c": 18.5,
       "lluvia_mm": 0.2,
-      "prob_lluvia_pct": 0,
-      "uv_max": 9.25,
+      "prob_lluvia_pct": 4,
+      "uv_max": 9.2,
       "amanecer": "2026-12-28T05:54",
       "atardecer": "2026-12-28T20:13"
     },
@@ -44,7 +44,7 @@
       "min_c": 20.3,
       "lluvia_mm": 0.0,
       "prob_lluvia_pct": 6,
-      "uv_max": 9.2,
+      "uv_max": 8.25,
       "amanecer": "2026-12-29T05:55",
       "atardecer": "2026-12-29T20:13"
     },
@@ -54,8 +54,8 @@
       "max_c": 28.0,
       "min_c": 18.7,
       "lluvia_mm": 0.5,
-      "prob_lluvia_pct": 49,
-      "uv_max": 7.75,
+      "prob_lluvia_pct": 54,
+      "uv_max": 6.65,
       "amanecer": "2026-12-30T05:56",
       "atardecer": "2026-12-30T20:13"
     },
@@ -76,7 +76,7 @@
       "max_c": 28.4,
       "min_c": 17.8,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 2,
+      "prob_lluvia_pct": 4,
       "uv_max": 9.2,
       "amanecer": "2027-01-01T05:57",
       "atardecer": "2027-01-01T20:14"
@@ -87,8 +87,8 @@
       "max_c": 30.1,
       "min_c": 20.4,
       "lluvia_mm": 0.0,
-      "prob_lluvia_pct": 4,
-      "uv_max": 8.75,
+      "prob_lluvia_pct": 9,
+      "uv_max": 9.05,
       "amanecer": "2027-01-02T05:58",
       "atardecer": "2027-01-02T20:14"
     }
