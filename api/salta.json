@@ -3,37 +3,26 @@
   "latitud": -24.79,
   "longitud": -65.41,
   "zona_horaria": "America/Argentina/Salta",
-  "actualizado": "2027-01-01T21:15",
+  "actualizado": "2027-01-02T04:15",
   "actual": {
-    "temperatura_c": 20.6,
-    "sensacion_termica_c": 23.8,
-    "humedad_pct": 91,
-    "precipitacion_mm": 0.18,
-    "viento_kmh": 1.5,
-    "viento_direccion_grados": 97,
-    "codigo_clima": 53,
+    "temperatura_c": 18.9,
+    "sensacion_termica_c": 22.2,
+    "humedad_pct": 100,
+    "precipitacion_mm": 0.35,
+    "viento_kmh": 0.4,
+    "viento_direccion_grados": 63,
+    "codigo_clima": 80,
     "es_de_dia": false
   },
   "pronostico": [
-    {
-      "fecha": "2027-01-01",
-      "codigo_clima": 53,
-      "max_c": 24.8,
-      "min_c": 18.2,
-      "lluvia_mm": 2.7,
-      "prob_lluvia_pct": 100,
-      "uv_max": 7.8,
-      "amanecer": "2027-01-01T06:35",
-      "atardecer": "2027-01-01T20:14"
-    },
     {
       "fecha": "2027-01-02",
       "codigo_clima": 95,
       "max_c": 25.6,
       "min_c": 18.5,
       "lluvia_mm": 23.6,
-      "prob_lluvia_pct": 99,
-      "uv_max": 9.05,
+      "prob_lluvia_pct": 100,
+      "uv_max": 7.4,
       "amanecer": "2027-01-02T06:36",
       "atardecer": "2027-01-02T20:14"
     },
@@ -43,8 +32,8 @@
       "max_c": 26.3,
       "min_c": 17.6,
       "lluvia_mm": 56.0,
-      "prob_lluvia_pct": 100,
-      "uv_max": 7.45,
+      "prob_lluvia_pct": 99,
+      "uv_max": 7.95,
       "amanecer": "2027-01-03T06:36",
       "atardecer": "2027-01-03T20:14"
     },
@@ -54,8 +43,8 @@
       "max_c": 24.9,
       "min_c": 17.1,
       "lluvia_mm": 18.8,
-      "prob_lluvia_pct": 94,
-      "uv_max": 9.9,
+      "prob_lluvia_pct": 87,
+      "uv_max": 10.2,
       "amanecer": "2027-01-04T06:37",
       "atardecer": "2027-01-04T20:14"
     },
@@ -65,8 +54,8 @@
       "max_c": 28.3,
       "min_c": 17.5,
       "lluvia_mm": 10.8,
-      "prob_lluvia_pct": 78,
-      "uv_max": 9.85,
+      "prob_lluvia_pct": 63,
+      "uv_max": 10.1,
       "amanecer": "2027-01-05T06:38",
       "atardecer": "2027-01-05T20:15"
     },
@@ -76,8 +65,8 @@
       "max_c": 27.7,
       "min_c": 19.3,
       "lluvia_mm": 5.1,
-      "prob_lluvia_pct": 73,
-      "uv_max": 8.6,
+      "prob_lluvia_pct": 67,
+      "uv_max": 9.0,
       "amanecer": "2027-01-06T06:39",
       "atardecer": "2027-01-06T20:15"
     },
@@ -88,9 +77,20 @@
       "min_c": 17.8,
       "lluvia_mm": 28.3,
       "prob_lluvia_pct": 89,
-      "uv_max": 10.35,
+      "uv_max": 9.7,
       "amanecer": "2027-01-07T06:39",
       "atardecer": "2027-01-07T20:15"
+    },
+    {
+      "fecha": "2027-01-08",
+      "codigo_clima": 81,
+      "max_c": 25.6,
+      "min_c": 17.7,
+      "lluvia_mm": 28.2,
+      "prob_lluvia_pct": 88,
+      "uv_max": 8.35,
+      "amanecer": "2027-01-08T06:40",
+      "atardecer": "2027-01-08T20:15"
     }
   ],
   "fuente": "Open-Meteo.com"
